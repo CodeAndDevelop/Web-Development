@@ -1,0 +1,97 @@
+body{
+    margin:0; 
+    display: flex;
+    justify-content: center;
+    background: greenyellow; 
+    font-family: cursive;
+}
+
+
+.form{
+    position: absolute;
+    top:30%; 
+    box-shadow: 0 4px 8px rgba(0,0,0,.3);
+    width:500px;
+    border-radius: 10px;
+    background-color: yellow;
+    
+
+
+}
+
+.input{
+    width:100%; 
+    box-sizing: border-box;
+    border: none;
+    border-radius: 10px 10px 0 0;
+    font-size: 18px;
+    font-family: cursive;
+    padding:20px; 
+
+   
+    
+
+}
+
+
+.input::placeholder{
+    font-size: 18px;
+    color:darkgray; 
+}
+
+
+
+
+.list 
+{
+    padding:0; 
+    margin:0; 
+    list-style: none;
+    
+
+}
+
+.list li{
+    padding:20px; 
+    border-top: 1px dotted gray;
+    
+}
+
+.fa-check-square {
+    position: absolute;
+    right:30px; 
+    color:green;
+    cursor: pointer;
+
+}
+
+.list li .fa-trash{
+    position: absolute;
+    right:5px;
+    align-items: center;
+    color:red; 
+    cursor: pointer;
+    
+}
+
+
+.list li.checked
+{
+    color:gray;
+    text-decoration: line-through;
+}
+
+.list .checked .fa-check-square{
+    color:gray; 
+}
+
+
+li div{
+    display: inline;
+    
+}
+
+
+
+
+

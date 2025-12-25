@@ -1,0 +1,75 @@
+body
+{
+    margin:0; 
+
+}
+
+.top-container
+{
+   background-image: url("image.jpg");
+   background-size: cover;
+   height:100vh; 
+   text-align: center;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+
+}
+
+
+.nav-bar
+{
+    display: flex;
+    position:fixed;
+    background-color: white;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.nav-bar ul{
+    list-style: none;
+    display: flex;
+
+
+}
+
+
+.nav-bar ul li a
+{
+    text-decoration: none;
+    margin:0 10px; 
+    font-family: cursive;
+    color:black;
+    font-size: 18px;
+
+
+}
+
+.nav-bar ul li a:hover
+{
+    color:red; 
+}
+
+.heading 
+{
+    color:white; 
+
+}
+
+
+.nav-bar.active ul li a  {
+  
+    color:white; 
+}
+
+.nav-bar.active{
+    background-color: black;
+}
+
+.text
+{
+    margin:50px 5%; 
+}

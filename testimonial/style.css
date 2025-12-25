@@ -1,0 +1,48 @@
+body
+{
+    margin:0; 
+    display: flex;
+    text-align: center;
+    height: 100vh;
+    align-items: center;
+}
+
+
+img{
+    height:100px; 
+    width:100px; 
+    border-radius: 50%; 
+    top:-50px; 
+    transform: translateX(-50%);
+    position: absolute;
+    
+
+
+}
+
+
+.testimonial-container
+{
+    background-color:slateblue; 
+    height:200px; 
+    width:400px; 
+    margin:50px; 
+    padding: 40px 20px;
+    position: relative;
+    border-radius: 10px;
+    font-family: cursive;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    color:white; 
+
+
+
+}
+
+.username
+{
+    font-size: 20px;
+    font-style: italic;
+    padding:40px; 
+    margin:50px;
+
+}

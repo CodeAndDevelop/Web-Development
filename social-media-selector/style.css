@@ -1,0 +1,79 @@
+body
+{
+    margin:0; 
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg,orange 20%,purple 80%);
+}
+
+.menu
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:300px; 
+    background-color: white;
+    padding:0 10px; 
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+.list
+{
+  width:300px; 
+  padding:0 10px; 
+  background-color: white;
+  border-radius: 10px;
+
+}
+
+li{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    
+
+}
+
+
+li p{
+    margin-left: 10px;
+
+}
+
+
+li:hover{
+    background-color: lightgray;
+    border-radius: 10px;
+    padding-left:10px; 
+    
+}
+
+
+ul.hide{
+    visibility: hidden;
+}
+
+.menu .active
+{
+    transform: rotate(180deg);
+}
+
+.menu .fa-angle-down{
+    transition: transform 0.2s;
+}
+
+.menu p
+{
+    display: flex;
+    align-items: center; 
+    margin:10px;   
+   
+}
+
+
+

@@ -1,0 +1,47 @@
+body{
+    height:100vh; 
+    margin:0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to left bottom ,purple,blue);
+    font-family: cursive;
+
+}
+
+
+.container{
+    background-color: rgba(255,255,255,.7);
+    padding: 20px  30px;
+    border-radius: 10px;
+    width:600px; 
+    text-align: center;
+    margin: 10px; 
+    box-shadow: 2px 4px 8px rgba(0,0,0,.3);
+
+}
+
+
+.btn{
+    padding:10px 20px; 
+    border-radius: 5px;
+    background-color: rgba(0,0,0,.9);
+    color:white; 
+    cursor: pointer;
+}
+
+.btn:active{
+    transform: scale(0.9);
+}
+.btn:hover{
+    background-color: blueviolet;
+}
+
+.heading{
+    letter-spacing: 4px;
+}
+
+.Autor{
+    font-size: 18px;
+    
+}

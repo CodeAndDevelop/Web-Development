@@ -1,0 +1,85 @@
+body
+{
+    margin:0; 
+    padding:0; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: cursive;
+    background: linear-gradient(to left bottom , lightgreen , lightblue);
+}
+
+.container
+{
+    width:600px; 
+    height:450px; 
+    background-color: rgba(255,255,255,0.3); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 5px;
+    margin-left: 15px;
+    box-shadow: 1px 3px rgba(0, 0, 0, 0.3);
+
+
+
+
+}
+
+.input
+{
+    height:15px; 
+    width:85%;
+    margin:10px;  
+    padding:10px 20px;
+    font-size: 18px;
+
+
+}
+
+.btn
+{
+    padding:10px 20px; 
+    width:96%; 
+    margin:10px; 
+    background: blue; 
+    cursor: pointer;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+
+}
+
+.btn:hover
+{
+    background-color: black;
+    color:white; 
+   
+}
+
+.contain
+{ 
+    margin-left:20px;  
+}
+
+#total
+{
+
+    display: block;
+    margin-top:20px; 
+    margin-left: 15px;
+    font-weight: 600;
+}
+
+.bill
+{
+    margin-left: 15px;
+    font-size: 18px;
+
+}
+
+h1{
+    text-align: center;
+}

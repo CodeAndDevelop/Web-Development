@@ -1,0 +1,124 @@
+body{
+    margin:0; 
+    
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    background:url("img.jpg");
+    background-size: cover;
+    font-size: 60px;
+    text-align: center;
+    text-shadow: 2px 4px 8px rgba(0,0,0,0.3);
+    transition: filter .7s;
+
+
+}
+
+.btn{
+    padding:77px 150px; 
+    cursor: pointer;
+    font-family: cursive;
+    border-radius: 10px;
+    background-color: black;
+    color:white; 
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.3);
+    font-size: 80px;
+    
+}
+
+.btn:active{
+    transform: scale(0.9);
+}
+
+.btn:hover{
+    background-color: blueviolet;
+}
+
+
+.pop-up-container{
+
+    position:fixed;
+    width:600px; 
+    background: url("tech.jpg");
+    height:500px; 
+    left:50%; 
+    top:30%; 
+    background-size: cover;
+    color:white; 
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: cursive;
+    font-size: 18px;
+    border-radius: 10px;
+    transition: display .2s ease-in;
+
+}
+
+.pop-up-container.active{
+    display: none;
+}
+
+
+.active.container{
+    filter:blur(5px) brightness(.9); 
+}
+
+h1{
+    color:white; 
+}
+
+h4{
+    font-size: 45px;
+
+}
+
+label{
+    margin-bottom: 5px;
+    font-size: 30px;
+
+
+}
+
+.input{
+    font-size: 18px;
+    border-radius: 5px;
+    border-color: white;
+    padding:20px; 
+
+}
+
+
+
+.input:placeholder{
+    font-size: 18px;
+
+}
+
+.pop-up-btn{
+    padding:30px 60px;   
+    border-radius: 5px;
+    color:white; 
+    background-color: black;
+    margin:10px; 
+    font-size: 20px;
+    cursor: pointer;
+
+}
+
+.close-icon{
+    position:absolute;
+    top:10px; 
+    right:10px; 
+    cursor: pointer; 
+}
+
+
+
