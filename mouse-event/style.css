@@ -1,0 +1,60 @@
+body
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: darkblue;
+    color:white; 
+    font-family: cursive;
+}
+
+.container
+{
+    display: flex;
+    text-align: center;
+
+
+}
+
+.Mouse-event
+{
+    border:1px solid darkgray; 
+    margin: 50px;
+    min-height: 100px;
+    min-width:180px; 
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  
+ 
+}
+
+.Mouse-event span
+{
+    font-size: 50px;
+     font-weight: 100;
+}
+
+.Mouse-event h4{
+    position: absolute;
+    top:-50%; 
+    left: 90px;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    color:lightgray; 
+
+ 
+
+}
+
+@media (max-width:500px) {
+
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    
+}

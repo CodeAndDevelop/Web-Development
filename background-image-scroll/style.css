@@ -1,0 +1,38 @@
+body
+{
+    margin:0; 
+
+}
+
+.bg-image
+{
+    background: url("image.jpg");
+    height:100vh; 
+    background-position: center;
+    background-size: 160%;
+    background-attachment:fixed;
+
+
+}
+
+.container
+{
+    padding:100px; 
+    
+}
+
+h1{
+    font-size: 50px;
+}
+
+
+p{
+    color:gray; 
+}
+
+@media (max-width:500px) {
+    .container{
+        padding:10px; 
+    }
+    
+}

@@ -1,0 +1,112 @@
+body
+{
+    margin:0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to left bottom ,lightblue,lightgreen);
+    font-family: cursive;
+}
+
+.password-genrator
+{
+    background-color: rgba(255,255,255,0.6);
+    width: 400px;
+    border-radius: 10px;
+    padding:20px 30px; 
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+
+
+}
+
+
+.input-container
+{
+   padding:5px; 
+   border: 3px solid black;
+   display: flex;
+   justify-content: space-between;
+   border-radius: 10px;
+
+
+}
+
+.input
+{
+    outline: none;
+    background-color: transparent;
+    border:none; 
+    padding:2px; 
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+
+.btn
+{
+    color:white; 
+    background-color: black;
+    border-radius: 10px;
+    margin: 10px 0; 
+    padding:10px 20px; 
+    cursor: pointer;
+   
+
+}
+
+.far{
+    cursor: pointer;
+    opacity: 0.3;
+}
+
+.far:hover
+{
+    opacity:0.8; 
+    
+}
+
+.btn:hover
+{
+    color:white; 
+    background-color: rgba(149, 12, 234, 0.844);
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.input::placeholder{
+    letter-spacing: 0;
+}
+
+.alert{
+    background-color: green;
+    width:300px; 
+    height: 50px;
+    position: fixed;
+    bottom:20px;
+    right:10px; 
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    font-size: 18px;
+    font-weight: 600; 
+    white-space: nowrap;
+
+
+}
+
+
+.btn:active{
+    transform: scale(0.95);
+}
+
+
+
+.alert.active{
+    right:-300px; 
+   
+}
+
+
+

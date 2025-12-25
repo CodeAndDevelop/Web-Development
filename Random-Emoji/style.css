@@ -1,0 +1,49 @@
+body
+{
+    margin:0; 
+    padding:0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    font-family: 'Courier New', Courier, monospace;
+    background:linear-gradient(to left bottom ,lightblue ,lightgreen);
+
+
+
+}
+
+
+.container
+{
+    background-color:rgba(255,255,255,0.4);
+    padding:20px; 
+    min-width: 400px;
+    text-align: center;
+    height: 250px;
+}
+
+.btn
+{
+    padding:15px; 
+   border:none; 
+   font-size:5rem;
+   cursor: pointer;
+   filter: grayscale();
+
+
+
+}
+
+.btn:hover
+{
+    filter:grayscale(0)
+}
+
+
+.para
+{
+    color:blue; 
+    font-weight: 600;
+}

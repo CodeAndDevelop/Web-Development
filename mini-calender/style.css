@@ -1,0 +1,52 @@
+body
+{
+    margin:0; 
+    display:flex; 
+    justify-content: center;
+    height:100vh; 
+    align-items: center;
+    background-color: rgb(190, 76, 190);
+}
+
+
+.calender-container
+{
+    height: 300px;
+    width:300px; 
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.month
+{
+    margin: 0;
+    height:50px; 
+    font-size: 40px;
+    text-align: center;
+    background-color: red;
+    color:white; 
+}
+
+
+.day
+{
+    color:darkgray; 
+    text-align: center;
+    font-size:20px; 
+}
+
+.date{
+    text-align: center;
+    margin:0; 
+    font-size: 80px;
+
+}
+
+.year
+{
+    text-align: center;
+    margin:60px 10px 15px 20px; 
+    
+}

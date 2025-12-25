@@ -1,0 +1,72 @@
+body{
+    margin:0; 
+    display:flex; 
+    flex-direction: column;
+    text-align: center;
+    height: 100vh;
+    justify-content: center;
+    background: url("nature.jpg");
+    background-size: cover;
+    font-family: 'Times New Roman';
+    
+
+}
+
+h2{
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    color:white;
+
+
+}
+
+.Clock
+{
+    display:flex; 
+    justify-content: center;
+    position:relative; 
+    
+
+}
+
+
+.Clock span
+{
+    background-color: slateblue;
+    margin: 5px;
+   height: 100px;
+   width:80px; 
+   display: flex;
+   opacity: 0.8;
+   color:white; 
+   justify-content: center;
+   align-items: center;
+   font-size: 50px;
+   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+
+    
+
+}
+
+
+.Clock .text{
+    height: 30px;
+    font-size: 10px;
+    text-transform: uppercase;
+    background-color: darkblue;
+    opacity: 0.8;
+    letter-spacing: 2px;
+
+
+}
+
+
+.Clock #ampm{
+    position:absolute; 
+    bottom:0px; 
+    height:30px;
+    width:60px;  
+    background-color: green;
+    font-size: 20px; 
+
+}

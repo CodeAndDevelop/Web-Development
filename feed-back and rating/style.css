@@ -1,0 +1,64 @@
+body{
+    margin:0; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+}
+
+.feedback{
+    background-color: white;
+    height:200px; 
+    width:400px;
+    box-shadow: 0 4px 8px rgba(0,0, 0, 0.3);
+    border-radius: 10px;
+    position: relative; 
+   
+
+}
+
+.emoji
+{
+    position:absolute; 
+    width:50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    left:50%;
+    transform: translateX(-50%);
+    overflow: hidden;
+    top:50px; 
+
+}
+
+.far{ 
+    margin:1px; 
+    transform: translateX(0);
+    transition: transfrom .2s;
+
+}
+
+.fa-star{
+    color:darkgray;
+    cursor: pointer;
+
+}
+
+.rating{
+    position:absolute;
+    left:50%; 
+    transform: translateX(-50%);
+    bottom:20%; 
+
+}
+
+.fa-star.active{
+    color:gold; 
+}
+
+
+
+
+
+

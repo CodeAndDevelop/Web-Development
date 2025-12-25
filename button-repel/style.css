@@ -1,0 +1,47 @@
+body{
+    margin:0; 
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center; 
+    background-color: aliceblue;
+}
+
+
+.btn
+{    
+    padding:20px 40px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    overflow: hidden;
+    background-color: aqua;
+    border-radius: 5px;
+    text-decoration: none;
+    position:relative; 
+    color:black; 
+}
+
+span
+{
+    position:relative;
+    z-index: 1; 
+}
+
+.btn::before{
+    width:0px; 
+    height:0px; 
+    content: "";
+    position:absolute; 
+    background-color: orangered;
+    border-radius: 50%;
+    left:var(--xpos); 
+    top:var(--ypos); 
+    transform: translate(-50%, -50%);
+    transition:width 0.5s, height 0.5s; 
+
+}
+
+.btn:hover::before{
+    height:300px; 
+    width:300px; 
+}
