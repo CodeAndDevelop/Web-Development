@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="login">
+        <h1 class="login-title" id="title">Register</h1>
+        <form action="register.php" method="post" class="login-form" class="login-from">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required class="form-input"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required class="form-input"><br><br>
+            <label for="password" placeholder="choose a strong password">Password:</label>
+
+            <input type="password" id="password" name="password" required class="form-input"><br><br>
+
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" id="confirm_password" name="confirm_password" required class="form-input"><br><br>
+            <button type="submit" class="login-button">Register</button>
+        </form>
+    </main>
+</body>
+</html>
