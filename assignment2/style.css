@@ -1,0 +1,224 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+.right{
+    width:54%; 
+    height: 100%;
+    background-color:#E5E5E569;
+
+}
+
+.left{
+    width:46%;
+    height: 100%;
+}
+
+img{
+    height: 428px; 
+    margin-top: 50px;
+
+}
+
+li{
+    list-style: none;
+}
+
+.nav{
+    display:flex; 
+    justify-content: space-around;
+    margin-top:28px; 
+    margin-left:65px; 
+    align-items: center;
+  
+}
+
+#digital{
+    font-family:'roboto', sans-serif; 
+    font-weight: 700;
+    font-size:30px; 
+    line-height: 100%; 
+    letter-spacing: 0;
+    color:#3751FE;
+}
+
+#content{
+    font-family: Open Sans;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+    color: #3751FE;
+    margin-top: 30px;
+    margin-left:2px; 
+
+}
+
+#welcome{
+    width: 362px;
+    height: 21px;
+    opacity: 1;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #00000099;
+    margin-top:20px; 
+    margin-bottom: 20px;
+
+
+}
+#email{
+    
+    opacity: 1;
+    color:purple;
+    margin-bottom:10px; 
+
+}
+
+.input{
+    display:flex; 
+    flex-direction: column;
+    color:#FFFFFF;
+    
+
+
+}
+
+input{
+    padding: 11px ;
+    width:520px; 
+    padding:22px; 
+    font-size: 16px;
+}
+
+.left{
+    margin-left:87px; 
+    margin-top:35px; 
+}
+.remember{
+    margin-top: 5px;
+
+}
+#remember-me{
+    width:10px;
+}
+
+.remember-forget{
+    display: flex;
+    justify-content: space-between;
+    margin-right:10px;
+}
+
+button{
+    padding:10px; 
+    margin-top:40px; 
+    width: 45;
+    height: 21;
+
+    opacity: 1;
+    font-family: Roboto;
+    font-weight: 400px;
+    font-size: 18px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-right: 30px;
+    box-shadow: none;
+    border:none;
+
+
+
+}
+
+#sign_up{
+    color:black; 
+    background-color:white;
+}
+
+#login{
+    color:white; 
+    background-color:  #3751FE;
+    box-shadow:2px 2px 1px 2px rgba(0,0,0,0.5 );
+    opacity: 2px;
+
+}
+
+
+
+.links{
+    margin-top: 150px;
+    display:flex; 
+    justify-content: space-around;
+
+}
+
+.navbar{
+    margin-left: 70px;
+    margin-top:30px; 
+    display: flex;
+    gap:10px;
+}
+
+.nav{
+    
+    text-decoration: none;
+    color:black;
+    display: inline-block;
+    transition: transfrom 0.3s ease;
+    
+}
+
+button:hover{
+    cursor: pointer;
+    color:white; 
+    background-color: black;
+    transform: scale(1.1);
+}
+
+#home:hover{
+    text-decoration: underline;
+    transform: scale(1.1);
+    text-decoration-color:blue ;
+    
+}
+
+#blog:hover{
+    text-decoration: underline;
+    transform: scale(1.1);
+    text-decoration-color:blue ;
+
+}
+
+#about:hover{
+    text-decoration: underline;
+    transform: scale(1.1);
+    text-decoration-color:blue ;
+
+}
+
+#pricing:hover{
+    text-decoration: underline;
+    transform: scale(1.1);
+    text-decoration-color:blue ;
+    
+}
+
+
+
+
+
+
+
